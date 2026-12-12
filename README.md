@@ -55,6 +55,7 @@ Computational linguistics is an interdisciplinary field concerned with the compu
 
 - [Universal Dependencies](https://universaldependencies.org/) – Cross-linguistic grammatical annotations for many languages.
 - [Corpus of Contemporary American English (COCA)](https://www.english-corpora.org/coca/) – 1+ billion words, genre-diverse English corpus.
+- [Parle French Sound Chart](https://getparle.app/french-sound-chart.csv) — French IPA inventory with spelling variants, example words and English articulation cues in CSV format.
 - [Project Gutenberg](https://www.gutenberg.org/) – Public domain books ideal for NLP.
 - [Common Crawl](https://commoncrawl.org/) – Massive web crawl dataset useful for language modeling.
 - [Tatoeba](https://tatoeba.org/) – Multilingual sentence and translation corpus.
