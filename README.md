@@ -65,6 +65,7 @@ Computational linguistics is an interdisciplinary field concerned with the compu
 - [Prodigy](https://prodi.gy/) – Annotation tool for training NLP models (by Explosion AI).
 - [UDPipe](https://ufal.mff.cuni.cz/udpipe) – Trainable pipeline for tokenization, POS tagging, lemmatization, and dependency parsing.
 - [TextBlob](https://textblob.readthedocs.io/en/dev/) – Simplified text processing for Python.
+- [yoio](https://github.com/bitchballout/yoio-bot) - A Brazilian open source chatbot built with classical computational linguistics: OpenNLP POS tagging trained on UD Portuguese, Markov chains, a PCFG grammar, TF-IDF and BM25, plus a 261,956 word Portuguese dictionary with slang. No AI and no language model.
 
 ## Research Papers
 
