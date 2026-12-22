@@ -59,6 +59,7 @@ Computational linguistics is an interdisciplinary field concerned with the compu
 - [Project Gutenberg](https://www.gutenberg.org/) – Public domain books ideal for NLP.
 - [Common Crawl](https://commoncrawl.org/) – Massive web crawl dataset useful for language modeling.
 - [Tatoeba](https://tatoeba.org/) – Multilingual sentence and translation corpus.
+- [Passage of Meaning (词渡)](https://github.com/yuzhang-zhong/passage-of-meaning) – Small, early-stage collection tracing semantic change in Chinese words through dated example sentences with sources, evidence grades and review notes.
 
 ## Tools & Platforms
 
