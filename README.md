@@ -59,6 +59,7 @@ Computational linguistics is an interdisciplinary field concerned with the compu
 - [Project Gutenberg](https://www.gutenberg.org/) – Public domain books ideal for NLP.
 - [Common Crawl](https://commoncrawl.org/) – Massive web crawl dataset useful for language modeling.
 - [Tatoeba](https://tatoeba.org/) – Multilingual sentence and translation corpus.
+- [Health Vietnam Multilingual Clinical Terminology](https://github.com/healthvietnam/healthvietnam.com) – Open CC-BY-4.0 clinical and public-health localization resource spanning 8 live site languages and 7 additional reference languages (15 locales total), archived on Zenodo (DOI: 10.5281/zenodo.25181432).
 
 ## Tools & Platforms
 
