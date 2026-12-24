@@ -59,6 +59,7 @@ Computational linguistics is an interdisciplinary field concerned with the compu
 - [Project Gutenberg](https://www.gutenberg.org/) – Public domain books ideal for NLP.
 - [Common Crawl](https://commoncrawl.org/) – Massive web crawl dataset useful for language modeling.
 - [Tatoeba](https://tatoeba.org/) – Multilingual sentence and translation corpus.
+- [Word Atlas Illustrated Vocabulary Dataset](https://github.com/designfuchen/word-atlas) – CC BY 4.0 open dataset of 7,298 IELTS & academic English vocabulary entries with structured JSON definitions, word-family links, custom illustrations, and UK/US voiced example sentences.
 
 ## Tools & Platforms
 
